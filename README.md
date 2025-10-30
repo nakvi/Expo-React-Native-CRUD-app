@@ -1,50 +1,51 @@
-# Welcome to your Expo app 👋
+# 🚀 React Native CRUD App (Expo + Expo Router + Axios)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple **CRUD (Create, Read, Update, Delete)** app built using **React Native (Expo)** and **Expo Router**, with API requests handled through **Axios** and a public **CrudCrud REST API** backend.
 
-## Get started
+---
 
-1. Install dependencies
+## 🧠 Features
 
-   ```bash
-   npm install
-   ```
+✅ Splash screen using Expo Router  
+✅ List users fetched from REST API  
+✅ Add new users (name, email)  
+✅ Edit and delete functionality (extendable)  
+✅ Custom reusable components (Input, Button, Card)  
+✅ Organized folder structure  
+✅ TypeScript support  
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 📂 Folder Structure
+app/
+├─ _layout.tsx # Expo Router Stack layout
+├─ index.tsx # Home screen (list users)
+├─ splash.tsx # Splash screen
+├─ add-edit-page.tsx # Add/Edit user screen
+components/
+├─ button.tsx
+├─ card.tsx
+├─ input.tsx
+utils/
+├─ api.ts # Axios instance configuration
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## ⚙️ Setup Instructions
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+### 1️⃣ Clone this repository
 ```bash
-npm run reset-project
-```
+git clone https://github.com/YOUR_USERNAME/react-native-crud-app.git
+cd react-native-crud-app
+### 2️⃣ Install dependencies
+npm install
+### 3️⃣ Run the Expo development server
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+🧑‍💻 Author
+Toseeq Naqvi
+💼 Full Stack Developer
+📍 Lahore, Pakistan
 
-## Learn more
+🔗 LinkedIn
+🐙 GitHub
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
